@@ -63,7 +63,7 @@ jobs:
             --minify \
             --baseURL "${STEPS_PAGES_OUTPUTS_BASE_URL}/"
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: ./public
 
