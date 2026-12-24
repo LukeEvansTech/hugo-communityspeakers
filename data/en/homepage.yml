@@ -169,11 +169,3 @@ venue:
     enable: true
     label: "View Map location"
     link: "contact"
-
-############################### Blog ######################################
-blog:
-  enable: false
-  title_outline: "News"
-  title: "Latest News"
-  content: "Accusantium provident suscipit dicta magni dolor deserunt nam obcaecati non veritatis optio."
-  # blog content comes from "content/blog" folder
